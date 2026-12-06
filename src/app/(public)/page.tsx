@@ -3,7 +3,6 @@ import HowItWorks from "@/components/sections/HowItWorks";
 import AboutUs from "@/components/sections/AboutUs";
 import Services from "@/components/sections/Services";
 import Portfolio from "@/components/sections/Portfolio";
-import Pricing from "@/components/sections/Pricing";
 import Contact from "@/components/sections/Contact";
 import ClientLogos from "@/components/sections/ClientLogos";
 import GoogleReviews from "@/components/sections/GoogleReviews";
@@ -30,7 +29,6 @@ export default function Home() {
       <ClientLogos />
       <GoogleReviews />
       <Portfolio />
-      <Pricing />
       <LatestPosts />
       <Marquee text="בואו נדבר • LET'S CREATE • בואו ניצור •" reverse />
       <Contact />

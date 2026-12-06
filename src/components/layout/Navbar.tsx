@@ -11,7 +11,6 @@ const SECTIONS = [
   { id: "about", label: "אודות", href: "#about" },
   { id: "services", label: "שירותים", href: "#services" },
   { id: "portfolio", label: "עבודות", href: "#portfolio" },
-  { id: "pricing", label: "מחירים", href: "#pricing" },
   { id: "contact", label: "צור קשר", href: "#contact" },
 ];
 

@@ -20,19 +20,6 @@ export interface Service {
   icon: string;
 }
 
-export interface PricingTier {
-  id: string;
-  name: string;
-  price: number;
-  currency: string;
-  period: string;
-  tagline: string;
-  sections: { title: string; items: string[] }[];
-  suitableFor: string;
-  recommended?: boolean;
-  cta: string;
-}
-
 export interface PortfolioProject {
   id: string;
   slug: string;
